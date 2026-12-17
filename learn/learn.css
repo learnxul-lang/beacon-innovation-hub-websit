@@ -1,0 +1,21 @@
+/* Learning centre: reuse the public BIH site palette and cards. */
+.learn-hero { padding: 64px 0 46px; background: linear-gradient(135deg,#f5f7ff,#f4fbfc); border-bottom: 1px solid var(--line); }
+.learn-hero h1 { margin: 14px 0; max-width: 780px; }
+.learn-section { padding-block: 32px; }
+.learn-field { padding: 22px; gap: 12px; }
+.learn-field-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.learn-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: var(--soft-purple,#eeeefe); color: var(--purple,#4f46a5); }
+.learn-status { border: 1px solid var(--line); color: #475569; font-size: .76rem; font-weight: 700; border-radius: 20px; padding: 4px 9px; }
+.learn-status-live { color: #166534; border-color: #bbdfc3; background: #f0fdf4; }
+.learn-field h3 { margin: 0; }
+.learn-field p { margin: 0; }
+.learn-course { margin-top: auto !important; padding-top: 8px; }
+.learn-course small { display: block; font-size: .83rem; margin-top: 4px; }
+.learn-muted { color: #64748b; font-size: .88rem; }
+.learn-field .btn { align-self: flex-start; white-space: normal; text-align: center; height: auto; padding-block: 9px; }
+.learn-access { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.learn-access p { margin-top: 7px; }
+.learn-skip { position: absolute; left: 12px; top: -100px; z-index: 2000; padding: 12px; background: white; }
+.learn-skip:focus { top: 12px; }
+.learn-field a:focus-visible, .learn-access a:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+@media(max-width:680px) { .learn-hero { padding: 40px 0 30px; } .learn-section { padding-block: 24px; } .learn-field { padding: 18px; } }
